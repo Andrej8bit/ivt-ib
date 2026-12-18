@@ -73,3 +73,9 @@ h2 {
 p + h2 {
     margin-top: 64px;
 }
+main a {
+    color: #a01515;
+}
+main a:hover {
+    color: #280a0a;
+}
