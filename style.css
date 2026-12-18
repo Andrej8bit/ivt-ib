@@ -1,0 +1,75 @@
+@font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-ExtraLight.ttf");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Manrope";
+    src: url("fonts/Manrope-ExtraBold.ttf");
+    font-weight: bold;
+}
+header {
+    padding: 16px;
+}
+body {
+    background-color: #6d6d6d;
+    font-family: "Manrope", Arial, sans-serif;
+    color: #fdfdfd;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+nav ul.menu {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    background-color: #631d1d;
+    width: fit-content;
+}
+.menu a {
+    color: #fdfdfd;
+    font-weight: bold;
+    font-size: 23px;
+    text-decoration: none;
+    background-color: #282828;
+    padding: 4px 20px;
+    display: inline-block;
+}
+main {
+    max-width: 700px;
+    margin: 0;
+    padding: 0 16px;
+    flex: 1;
+}
+nav a:hover {
+    color: #fdfdfd;
+    background-color: #631d1d;
+}
+footer {
+    padding: 16px;
+}
+.menu a.active {
+    background-color: #631d1d;
+}
+section {
+    font-size: 18px;
+}
+h1 {
+    font-size: 28px;
+}
+h2 {
+    font-size: 24px;
+}
+.abt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: square;
+}
+p + h2 {
+    margin-top: 64px;
+}
